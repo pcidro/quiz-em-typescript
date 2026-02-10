@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Quiz em Typescript</title>
+</head>
+
+<body>
+
+  <div id="telainicial">
+    <h1>Escolha o nível das perguntas</h1>
+    <ul class="niveis">
+      <li data-nivel="facil">Fácil</li>
+      <li data-nivel="medio">Médio</li>
+      <li data-nivel="dificil">Dificil</li>
+    </ul>
+
+  </div>
+
+  <div id="quiz">
+    <h1>Quiz em typescript Paulinho</h1>
+    <div class="status">
+      <span id="perguntaTexto"></span>
+      <span id="pontuacaoTexto"></span>
+    </div>
+
+    <h2 class="perguntas" id="perguntas">
+
+    </h2>
+
+    <div class="respostas" id="respostas">
+
+    </div>
+
+    <div class="feedback" id="feedback">
+
+    </div>
+
+  </div>
+
+  <div id="resultado" class="resultado"></div>
+
+  <script src="/dist/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,193 @@
+{
+  "facil": [
+    {
+      "pergunta": "Qual o nome real do Homem-Aranha?",
+      "respostas": ["Peter Parker", "James Brown", "Jupiter", "Leoncio"],
+      "correta": 0
+    },
+    {
+      "pergunta": "Qual é a capital da França?",
+      "respostas": ["Londres", "Berlim", "Paris", "Madri"],
+      "correta": 2
+    },
+    {
+      "pergunta": "Em que continente fica o Brasil?",
+      "respostas": ["América do Sul", "América do Norte", "Europa", "África"],
+      "correta": 0
+    },
+    {
+      "pergunta": "Quantos lados tem um triângulo?",
+      "respostas": ["2", "3", "4", "5"],
+      "correta": 1
+    },
+    {
+      "pergunta": "Qual é o planeta mais próximo do Sol?",
+      "respostas": ["Vênus", "Terra", "Mercúrio", "Marte"],
+      "correta": 2
+    },
+    {
+      "pergunta": "Quem pintou 'A Última Ceia'?",
+      "respostas": ["Michelangelo", "Leonardo da Vinci", "Rafael", "Donatello"],
+      "correta": 1
+    },
+    {
+      "pergunta": "Quantos minutos tem uma hora?",
+      "respostas": ["50", "60", "70", "100"],
+      "correta": 1
+    },
+    {
+      "pergunta": "Qual é o maior país do mundo em área territorial?",
+      "respostas": ["Canadá", "China", "Estados Unidos", "Rússia"],
+      "correta": 3
+    },
+    {
+      "pergunta": "Em que estação do ano caem as folhas das árvores?",
+      "respostas": ["Primavera", "Verão", "Outono", "Inverno"],
+      "correta": 2
+    },
+    {
+      "pergunta": "Qual destes animais é um mamífero?",
+      "respostas": ["Tubarão", "Pinguim", "Crocodilo", "Baleia"],
+      "correta": 3
+    }
+  ],
+  "medio": [
+    {
+      "pergunta": "Quem pintou a 'Mona Lisa'?",
+      "respostas": [
+        "Vincent van Gogh",
+        "Leonardo da Vinci",
+        "Pablo Picasso",
+        "Claude Monet"
+      ],
+      "correta": 1
+    },
+    {
+      "pergunta": "Em que continente fica o Egito?",
+      "respostas": ["Ásia", "Europa", "África", "América"],
+      "correta": 2
+    },
+    {
+      "pergunta": "Qual o metal mais abundante na crosta terrestre?",
+      "respostas": ["Ferro", "Cobre", "Alumínio", "Ouro"],
+      "correta": 2
+    },
+    {
+      "pergunta": "Quantos ossos tem o corpo humano adulto?",
+      "respostas": ["206", "198", "215", "180"],
+      "correta": 0
+    },
+    {
+      "pergunta": "Qual é o país com maior população do mundo?",
+      "respostas": ["Estados Unidos", "Índia", "China", "Brasil"],
+      "correta": 1
+    },
+    {
+      "pergunta": "Em que ano o homem pisou na Lua pela primeira vez?",
+      "respostas": ["1965", "1969", "1972", "1975"],
+      "correta": 1
+    },
+    {
+      "pergunta": "Qual o nome do processo de transformação de água em vapor?",
+      "respostas": [
+        "Condensação",
+        "Evaporação",
+        "Precipitação",
+        "Solidificação"
+      ],
+      "correta": 1
+    },
+    {
+      "pergunta": "Quantos estados tem o Brasil?",
+      "respostas": ["24", "25", "26", "27"],
+      "correta": 3
+    },
+    {
+      "pergunta": "Qual é o menor país do mundo?",
+      "respostas": ["Mônaco", "Vaticano", "San Marino", "Liechtenstein"],
+      "correta": 1
+    },
+    {
+      "pergunta": "Qual gás as plantas absorvem da atmosfera?",
+      "respostas": [
+        "Oxigênio",
+        "Nitrogênio",
+        "Dióxido de carbono",
+        "Hidrogênio"
+      ],
+      "correta": 2
+    }
+  ],
+  "dificil": [
+    {
+      "pergunta": "Qual é o único imperador bizantino que recuperou temporariamente a Itália dos ostrogodos no século VI?",
+      "respostas": ["Justiniano I", "Heráclio", "Constantino XI", "Basílio II"],
+      "correta": 0
+    },
+    {
+      "pergunta": "Qual é a constante de Planck em joules-segundo?",
+      "respostas": [
+        "6,626 × 10⁻³⁴",
+        "9,109 × 10⁻³¹",
+        "1,602 × 10⁻¹⁹",
+        "3,141 × 10⁻³⁴"
+      ],
+      "correta": 0
+    },
+    {
+      "pergunta": "Em qual batalha Napoleão sofreu sua primeira grande derrota em campo aberto?",
+      "respostas": ["Waterloo", "Leipzig", "Aspern-Essling", "Borodino"],
+      "correta": 2
+    },
+    {
+      "pergunta": "Qual é a capital do Quirguistão?",
+      "respostas": ["Dushanbe", "Ashgabat", "Bishkek", "Almaty"],
+      "correta": 2
+    },
+    {
+      "pergunta": "Quem foi o primeiro califa do Islã após a morte de Maomé?",
+      "respostas": [
+        "Ali ibn Abi Talib",
+        "Umar ibn al-Khattab",
+        "Abu Bakr",
+        "Uthman ibn Affan"
+      ],
+      "correta": 2
+    },
+    {
+      "pergunta": "Qual elemento químico possui o símbolo 'W' na tabela periódica?",
+      "respostas": ["Wolfrâmio (Tungstênio)", "Vanádio", "Tálio", "Urânio"],
+      "correta": 0
+    },
+    {
+      "pergunta": "Qual tratado estabeleceu a divisão da Polônia entre Rússia, Prússia e Áustria em 1795?",
+      "respostas": [
+        "Terceira Partição da Polônia",
+        "Tratado de Tilsit",
+        "Congresso de Viena",
+        "Paz de Brest-Litovsk"
+      ],
+      "correta": 0
+    },
+    {
+      "pergunta": "Quantos satélites naturais possui o planeta Urano?",
+      "respostas": ["13", "27", "79", "82"],
+      "correta": 1
+    },
+    {
+      "pergunta": "Qual filósofo pré-socrático afirmou que 'tudo flui' e que não é possível entrar duas vezes no mesmo rio?",
+      "respostas": ["Parmênides", "Tales de Mileto", "Heráclito", "Anaxágoras"],
+      "correta": 2
+    },
+    {
+      "pergunta": "Qual é o nome do famoso manuscrito medieval ilustrado irlandês do século IX?",
+      "respostas": [
+        "Livro de Kells",
+        "Codex Gigas",
+        "Evangelhos de Lindisfarne",
+        "Codex Sinaiticus"
+      ],
+      "correta": 0
+    }
+  ]
+}
